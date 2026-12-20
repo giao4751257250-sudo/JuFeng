@@ -1,0 +1,43 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt" android:width="420dp" android:height="92dp"
+    android:viewportWidth="420" android:viewportHeight="92">
+    <!-- 原创静态山水题图。渐变只在向量资源首次绘制时生成，无动画和联网图片。 -->
+    <path android:pathData="M0,0H420V92H0Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="0" android:startY="0" android:endX="0" android:endY="92"
+                android:startColor="#D0DFCE" android:centerColor="#F6E6BC" android:endColor="#8EB19A" />
+        </aapt:attr>
+    </path>
+    <path android:fillColor="#55FFF8DF" android:pathData="M232,11c16,-3 22,-2 24,-1l9,1l-15,1l18,1l-69,3zM326,20l40,-4l18,2l-11,1l26,1zM88,25l73,-6l42,3l-8,2l24,1l-79,3z"/>
+    <path android:fillColor="#C9412E" android:pathData="M276,26m-13,0a13,13 0,1 0,26 0a13,13 0,1 0,-26 0" />
+    <path android:fillColor="#99F6E7C5" android:pathData="M254,29l23,-2l25,1l-28,1l12,2l-37,1z"/>
+    <path android:fillColor="#86A997" android:pathData="M19,70L63,55L94,58L112,43L136,48L156,31L167,34L178,24L188,30L203,45L225,51L239,45L248,37L260,45L275,50L293,31L302,33L320,20L329,27L354,41L363,40L387,22L402,33L420,24V92H0Z"/>
+    <path android:fillColor="#648D80" android:pathData="M77,73Q104,68 132,51L147,53L166,42L172,47L189,38L207,52L224,57L240,45L247,51L256,49L284,63L319,40L328,42L346,30L361,51L385,42L420,52V92H0Z"/>
+    <path android:fillColor="#7AFFEAC5" android:pathData="M74,52l100,5l-39,1l85,5l-54,2L37,59zM221,53l27,0l-5,1l46,1l-13,2l41,1l-72,1z"/>
+    <path android:pathData="M0,80L53,61L85,71L103,59L131,61L158,52L173,58L184,47L190,46L198,36L203,31L212,14L217,11L224,18L227,26L232,29L242,48L250,53L258,51L272,62L282,65L298,57L312,59L328,48L349,63L381,46L420,24V92H0Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="213" android:startY="11" android:endX="225" android:endY="87"
+                android:startColor="#3F8D73" android:centerColor="#266654" android:endColor="#173F38" />
+        </aapt:attr>
+    </path>
+    <path android:fillColor="#4891C8A0" android:pathData="M173,58L184,47L190,46L198,36L203,31L212,14L217,11L208,36L209,30L194,54L205,45L188,61L174,67L159,64Z M213,36l10,-14l-5,16l9,-8l-8,14l-17,12z"/>
+    <path android:fillColor="#70234D44" android:pathData="M217,11L224,18L227,26L232,29L242,48L250,53L258,51L272,62L240,56L226,39L232,54L219,43L225,32Z"/>
+    <path android:fillColor="#00000000" android:strokeColor="#B5E1C285" android:strokeWidth="0.75"
+        android:pathData="M145,65Q187,59 208,25L214,18M183,64Q200,54 211,40M201,59L212,48L216,39M219,17Q227,33 231,35L241,51L247,55M243,60L258,56L266,62M272,66Q291,66 306,58M244,69Q264,65 279,69"/>
+    <path android:fillColor="#173F38" android:pathData="M0,64L40,56L76,60L97,47L115,54L121,52L150,66L172,72L197,69L209,63L227,67L240,75L253,77L274,75L309,68L340,58L375,61L395,48L420,42V92H0Z"/>
+    <path android:fillColor="#00000000" android:strokeColor="#A1E7CA8E" android:strokeWidth="0.7"
+        android:pathData="M111,58Q155,82 190,75T252,81T359,62M99,63Q145,86 192,78T257,85T395,64M149,84Q178,83 196,82T247,87M284,86Q315,81 341,70"/>
+    <path android:fillColor="#00000000" android:strokeColor="#24483E" android:strokeWidth="1.15"
+        android:pathData="M235,20q3,-1 5,2q2,-3 5,-3M247,14q2,0 4,2q1,-2 3,-2M172,16q3,0 5,2q1,-2 4,-2" />
+    <path android:pathData="M0,0H420V92H0Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="0" android:startY="0" android:endX="420" android:endY="0">
+                <item android:offset="0" android:color="#102E2A" />
+                <item android:offset="0.23" android:color="#F0153B34" />
+                <item android:offset="0.46" android:color="#002F584B" />
+                <item android:offset="0.69" android:color="#002F584B" />
+                <item android:offset="1" android:color="#85214033" />
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>
